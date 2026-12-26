@@ -26,6 +26,10 @@ provide `\url`, then cite the software with `\cite{orfeus-data-visualization}`.
 If you used a different release or commit, use its year and permalink in the
 entry.
 
+The same metadata is in [`CITATION.cff`](CITATION.cff), which GitHub uses for
+the **Cite this repository** button. Keep the two in sync when you update the
+cited commit.
+
 ## Data Requirements 
 
 The application will run without a `data` directory but will default to "Stub Mode" with placeholders and a warning that data is missing.
