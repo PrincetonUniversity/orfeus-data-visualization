@@ -2,6 +2,30 @@
 
 ORFEUS Data Visualization is an application for visualizing energy demand scenarios, risk allocation, and LMPs. The app provides data visualization for [Operational Risk Financialization of Electricity Under Stochasticity](https://orfeus.princeton.edu) (ORFEUS), Princeton University’s PERFORM team. 
 
+## Citing ORFEUS Data Visualization
+
+For a publication list, you can use this software citation.
+
+> René Carmona, Ronnie Sircar, and Michael Bino. *ORFEUS Data Visualization*. Princeton University. GitHub repository, 2026. [Commit `ac776ab`](https://github.com/PrincetonUniversity/orfeus-data-visualization/tree/ac776ab364578b0fa2c18ece0b36fc237f325656)
+
+For LaTeX, add this BibTeX entry to your `.bib` file.
+
+```bibtex
+@misc{orfeus-data-visualization,
+  author       = {Carmona, Ren{\'e} and Sircar, Ronnie and Bino, Michael},
+  title        = {{ORFEUS} Data Visualization},
+  year         = {2026},
+  howpublished = {GitHub repository,
+                  \url{https://github.com/PrincetonUniversity/orfeus-data-visualization/tree/ac776ab364578b0fa2c18ece0b36fc237f325656}}
+}
+```
+
+Load `\usepackage{url}` in your preamble if your template does not already
+provide `\url`, then cite the software with `\cite{orfeus-data-visualization}`.
+
+If you used a different release or commit, use its year and permalink in the
+entry.
+
 ## Data Requirements 
 
 The application will run without a `data` directory but will default to "Stub Mode" with placeholders and a warning that data is missing.
