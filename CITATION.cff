@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ORFEUS Data Visualization"
+abstract: >-
+  An application for visualizing energy demand scenarios, risk allocation,
+  and locational marginal prices (LMPs) for Operational Risk Financialization
+  of Electricity Under Stochasticity (ORFEUS), Princeton University's PERFORM
+  team.
+authors:
+  - family-names: Carmona
+    given-names: René
+    affiliation: Princeton University
+  - family-names: Sircar
+    given-names: Ronnie
+    affiliation: Princeton University
+  - family-names: Bino
+    given-names: Michael
+    affiliation: Princeton University
+repository-code: "https://github.com/PrincetonUniversity/orfeus-data-visualization"
+url: "https://orfeus.princeton.edu"
+commit: ac776ab364578b0fa2c18ece0b36fc237f325656
+date-released: 2026-11-17
